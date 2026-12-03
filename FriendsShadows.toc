@@ -4,6 +4,8 @@
 ## Notes-frFR: Masque le nom réel (Real ID) des amis Battle.net : liste d'amis, infobulle, notifications, et le numéro de ton BattleTag.
 ## Author: DyronBe
 ## Version: @project-version@
+## IconTexture: Interface\AddOns\FriendsShadows\Logo
 ## Category: User Interface
+## X-Curse-Project-ID: 1848614
 
 FriendsShadows.lua

@@ -1,5 +1,7 @@
 # FriendsShadows
 
+<p align="center"><img src="docs/logo.png" alt="logo" width="160"></p>
+
 Keep your Battle.net friends' real names off screen. FriendsShadows shows their BattleTag instead, without the `#1234` number, and hides the number of your own BattleTag.
 
 It is made for streaming, recording and screenshots: no real name or full BattleTag on screen, even for a second.
