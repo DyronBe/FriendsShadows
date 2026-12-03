@@ -1,0 +1,9 @@
+## Interface: 16001, 120100, 120105, 120107
+## Title: FriendsShadows
+## Notes: Hides the real names (Real ID) of Battle.net friends: friends list, tooltips, notifications, and your own BattleTag number.
+## Notes-frFR: Masque le nom réel (Real ID) des amis Battle.net : liste d'amis, infobulle, notifications, et le numéro de ton BattleTag.
+## Author: DyronBe
+## Version: @project-version@
+## Category: User Interface
+
+FriendsShadows.lua

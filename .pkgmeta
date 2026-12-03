@@ -1,0 +1,7 @@
+package-as: FriendsShadows
+
+ignore:
+  - deploy.sh
+  - README.md
+  - .github
+  - docs
